@@ -1,0 +1,18 @@
+{
+  "dev": {
+    "baseURL": "https://www.saucedemo.com",
+    "apiBaseURL": "https://jsonplaceholder.typicode.com"
+  },
+  "qa": {
+    "baseURL": "https://www.saucedemo.com",
+    "apiBaseURL": "https://jsonplaceholder.typicode.com"
+  },
+  "uat": {
+    "baseURL": "https://www.saucedemo.com",
+    "apiBaseURL": "https://jsonplaceholder.typicode.com"
+  },
+  "prod": {
+    "baseURL": "https://www.saucedemo.com",
+    "apiBaseURL": "https://jsonplaceholder.typicode.com"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "playwright-ts-automation-framework",
+  "version": "1.0.0",
+  "description": "Production-ready Playwright Test automation framework using TypeScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "smoke": "npx playwright test --grep \"@smoke\"",
+    "regression": "npx playwright test --grep \"@regression\"",
+    "api": "npx playwright test tests/api",
+    "dev": "cross-env NODE_ENV=dev npx playwright test",
+    "qa": "cross-env NODE_ENV=qa npx playwright test",
+    "uat": "cross-env NODE_ENV=uat npx playwright test",
+    "prod": "cross-env NODE_ENV=prod npx playwright test",
+    "report": "npx playwright show-report reports/playwright-report",
+    "allure:generate": "allure generate reports/allure-results --clean -o reports/allure-report",
+    "allure:open": "allure open reports/allure-report",
+    "lint": "npx eslint . --ext .ts",
+    "lint:fix": "npx eslint . --ext .ts --fix",
+    "format": "npx prettier --write .",
+    "typecheck": "npx tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@faker-js/faker": "^9.0.0",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "allure-playwright": "^3.0.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^2.0.0",
+    "prettier": "^3.3.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.50.0",
+    "dotenv": "^16.4.0"
+  }
+}

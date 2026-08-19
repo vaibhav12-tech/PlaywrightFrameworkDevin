@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+lib/
+dist/
+*.tsbuildinfo
+
+# Playwright output
+test-results/
+reports/
+allure-results/
+screenshots/
+videos/
+traces/
+
+# Keep placeholder files for required empty directories
+!reports/.gitkeep
+!screenshots/.gitkeep
+!videos/.gitkeep
+!traces/.gitkeep
+
+# Environment files (keep .env examples only)
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
